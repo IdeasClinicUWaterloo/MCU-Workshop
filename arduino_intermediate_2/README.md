@@ -12,7 +12,7 @@ This intermediate workshop bridges digital audio theory with embedded microcontr
 - 1x Custom Synthesizer PCB
 - 1x USB-C to USB-A Cable
 - 1x Speaker Cabinet
-- Audacity installed
+- [Audacity](https://www.audacityteam.org/download/) installed
 - Arduino IDE installed
 
 # Table of Contents
