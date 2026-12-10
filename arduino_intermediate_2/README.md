@@ -19,7 +19,7 @@ This intermediate workshop bridges digital audio theory with embedded microcontr
 
 # Audacity Installation
 
-[Audacity](https://www.audacityteam.org/download/) is a free and open-source DAW (digital audio workstation) which you will be using to explore the mathematics of sound waves. Click on the hyperlink to download the software from Audacity's website. Ensure that you are downloading the correct version for your operating system. **Choose the “Download without Muse Hub “option**.
+[Audacity](https://www.audacityteam.org/download/) is a free and open-source DAW (digital audio workstation) which you will be using to explore the mathematics of sound waves. Click on the hyperlink to download the software from Audacity's website. Ensure that you are downloading the correct version for your operating system.
 
 # Arduino IDE Configuration
 
