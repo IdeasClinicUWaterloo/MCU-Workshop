@@ -4,14 +4,16 @@ title: 'Arduino Intermediate Activity: Sound & Synthesizers'
 
 # Welcome to the Synthesizer & Sound Physics Workshop!
 
-This intermediate workshop bridges digital audio theory with embedded microcontroller programming. You will first explore how frequency, amplitude, wave interference, and envelopes shape sound in Audacity, and then program a Seeeduino Nano synthesizer PCB to play multi-note melodies and custom sequences.
+In this intermediate workshop you will first explore how frequency, amplitude, wave interference, and envelopes shape sound in Audacity. Then you will program a Seeeduino Nano synthesizer PCB to play a song.
 
 # Required Materials
 
 - 1x Seeeduino Nano
 - 1x Custom Synthesizer PCB
-- 1x USB-C to USB-A Cable
-- 1x Speaker Cabinet
+- 1x USB-C to USB-A or USB-C to USB-C Cable
+- 1x Speaker
+- 1x Breadboard
+- Jumper wires
 - Audacity installed
 - Arduino IDE installed
 
